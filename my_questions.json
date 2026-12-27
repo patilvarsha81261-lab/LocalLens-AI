@@ -1,0 +1,127 @@
+[
+ {
+  "type": "easy",
+  "question": "What is the duration of the undergraduate degree programme in Computer Science and Engineering?",
+  "expected": "Four years"
+ },
+ {
+  "type": "easy",
+  "question": "How many total credits are proposed for the four-year B.Tech/B.E. programme in CSE?",
+  "expected": "163 credits"
+ },
+ {
+  "type": "easy",
+  "question": "What does CSE stand for?",
+  "expected": "Computer Science and Engineering"
+ },
+ {
+  "type": "easy",
+  "question": "How many semesters are included in a four-year programme?",
+  "expected": "8 semesters"
+ },
+ {
+  "type": "easy",
+  "question": "What is the name of the organisation that published this curriculum?",
+  "expected": "All India Council for Technical Education"
+ },
+ {
+  "type": "easy",
+  "question": "What is the full form of AICTE?",
+  "expected": "All India Council for Technical Education"
+ },
+ {
+  "type": "easy",
+  "question": "What is the minimum duration of the undergraduate programme?",
+  "expected": "Four years"
+ },
+ {
+  "type": "easy",
+  "question": "What is the title of the curriculum document?",
+  "expected": "Model Curriculum for UG Degree Course in Computer Science and Engineering (Engineering and Technology) 2022"
+ },
+ {
+  "type": "easy",
+  "question": "Which engineering discipline does this curriculum cover?",
+  "expected": "Computer Science and Engineering"
+ },
+ {
+  "type": "easy",
+  "question": "Which year is mentioned in the curriculum model title?",
+  "expected": "2022"
+ },
+ {
+  "type": "difficult",
+  "question": "What are the major categories of courses included in the CSE curriculum?",
+  "expected": "Humanities and Social Sciences including Management, Basic Science, Engineering Science, Professional Core, Professional Electives, Open Electives, Project and other specified course categories."
+ },
+ {
+  "type": "difficult",
+  "question": "Explain the credit distribution across the major course categories in the CSE programme.",
+  "expected": "The curriculum provides a category-wise credit breakup totalling 163 credits."
+ },
+ {
+  "type": "difficult",
+  "question": "What is the internal assessment and end-semester examination weightage for theory courses?",
+  "expected": "Internal assessment 40 percent and end-semester examination 60 percent."
+ },
+ {
+  "type": "difficult",
+  "question": "What is the internal assessment and end-semester examination weightage for practical courses?",
+  "expected": "Internal assessment 60 percent and end-semester examination 40 percent."
+ },
+ {
+  "type": "difficult",
+  "question": "How many industrial visits are mandatory for students in each semester?",
+  "expected": "One industrial visit every semester."
+ },
+ {
+  "type": "difficult",
+  "question": "What workshop is mandatory after the fifth semester?",
+  "expected": "A one-week workshop during winter break on professional, industry or entrepreneurial orientation."
+ },
+ {
+  "type": "difficult",
+  "question": "How frequently should expert lectures be organised?",
+  "expected": "At least one expert lecture per semester for each branch."
+ },
+ {
+  "type": "difficult",
+  "question": "What are the three project courses included in the later semesters?",
+  "expected": "Project-I in semester VI, Project-II in semester VII and Project-III in semester VIII."
+ },
+ {
+  "type": "difficult",
+  "question": "What is the proposed maximum credit limit for online courses in Mode 4?",
+  "expected": "8 credits."
+ },
+ {
+  "type": "difficult",
+  "question": "What multiple exit options are suggested for B.Tech CSE students?",
+  "expected": "Certificate in Computer Science after completing specified requirements, or BSc in Computer Science after completing specified requirements, with re-entry options."
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the placement percentage of this university?",
+  "expected": "I could not find this information in the uploaded document"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the average salary package offered to CSE students?",
+  "expected": "I could not find this information in the uploaded document"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Who is the current Head of the CSE Department at this university?",
+  "expected": "I could not find this information in the uploaded document"
+ },
+ {
+  "type": "unanswerable",
+  "question": "How many students were admitted to this university in 2026?",
+  "expected": "I could not find this information in the uploaded document"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the hostel fee for CSE students?",
+  "expected": "I could not find this information in the uploaded document"
+ }
+]
