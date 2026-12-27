@@ -1,0 +1,8 @@
+streamlit>=1.45,<2
+PyMuPDF>=1.25,<2
+chromadb>=1.0,<2
+fastembed>=0.7,<1
+ollama>=0.5,<1
+psutil>=6
+pandas>=2.2,<3
+pytest>=8

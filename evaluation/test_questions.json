@@ -1,0 +1,127 @@
+[
+ {
+  "type": "easy",
+  "question": "What are the four functions of the AI RMF Core?",
+  "expected": "Govern, Map, Measure, Manage"
+ },
+ {
+  "type": "easy",
+  "question": "Which organization published the AI RMF?",
+  "expected": "NIST"
+ },
+ {
+  "type": "easy",
+  "question": "When was AI RMF 1.0 released?",
+  "expected": "January 2023"
+ },
+ {
+  "type": "easy",
+  "question": "Is use of the AI RMF mandatory or voluntary?",
+  "expected": "Voluntary"
+ },
+ {
+  "type": "easy",
+  "question": "What does TEVV stand for?",
+  "expected": "Test, evaluation, verification, and validation"
+ },
+ {
+  "type": "easy",
+  "question": "Which function is cross-cutting across the others?",
+  "expected": "Govern"
+ },
+ {
+  "type": "easy",
+  "question": "What companion resource suggests actions for the framework?",
+  "expected": "The AI RMF Playbook"
+ },
+ {
+  "type": "easy",
+  "question": "Which Act directed NIST to develop the framework?",
+  "expected": "National Artificial Intelligence Initiative Act of 2020"
+ },
+ {
+  "type": "easy",
+  "question": "Name the risk response options.",
+  "expected": "Mitigating, transferring, avoiding, accepting"
+ },
+ {
+  "type": "easy",
+  "question": "What are AI RMF Profiles?",
+  "expected": "Implementations of the functions for a specific setting or application"
+ },
+ {
+  "type": "difficult",
+  "question": "List the characteristics of trustworthy AI.",
+  "expected": "Valid and reliable; safe; secure and resilient; accountable and transparent; explainable and interpretable; privacy-enhanced; fair with harmful bias managed"
+ },
+ {
+  "type": "difficult",
+  "question": "Which characteristic is the base for the others, and why?",
+  "expected": "Valid and reliable; it is a necessary condition of trustworthiness"
+ },
+ {
+  "type": "difficult",
+  "question": "What three categories of AI bias are identified?",
+  "expected": "Systemic; computational and statistical; human-cognitive"
+ },
+ {
+  "type": "difficult",
+  "question": "How do security and resilience differ?",
+  "expected": "Resilience is recovering from adverse events; security includes resilience plus protection and response"
+ },
+ {
+  "type": "difficult",
+  "question": "Distinguish explainability from interpretability.",
+  "expected": "Explainability is how the system works; interpretability is what the output means"
+ },
+ {
+  "type": "difficult",
+  "question": "How is risk defined?",
+  "expected": "A composite of an event's probability and the magnitude of its consequences"
+ },
+ {
+  "type": "difficult",
+  "question": "What challenges exist in measuring AI risk?",
+  "expected": "Third-party data and software, emergent risks, lack of reliable metrics, lifecycle stage, real-world settings, inscrutability, human baseline"
+ },
+ {
+  "type": "difficult",
+  "question": "What is residual risk?",
+  "expected": "Risk remaining after risk treatment"
+ },
+ {
+  "type": "difficult",
+  "question": "How does AI risk differ from traditional software risk? Give examples.",
+  "expected": "Data dependence and drift, complexity, opacity, harder testing, among others"
+ },
+ {
+  "type": "difficult",
+  "question": "What should happen if an AI system presents unacceptable risk?",
+  "expected": "Development and deployment should safely cease until risks are sufficiently managed"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What fine applies for not following the AI RMF?",
+  "expected": "I could not find this information in the uploaded document"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the annual budget of the AI RMF program?",
+  "expected": "I could not find this information in the uploaded document"
+ },
+ {
+  "type": "unanswerable",
+  "question": "Which GPU does the framework recommend?",
+  "expected": "I could not find this information in the uploaded document"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What accuracy percentage must a model reach to be compliant?",
+  "expected": "I could not find this information in the uploaded document"
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the exam fee for AI RMF certification?",
+  "expected": "I could not find this information in the uploaded document"
+ }
+]

@@ -1,0 +1,15 @@
+[server]
+address = "127.0.0.1"
+maxUploadSize = 25
+enableXsrfProtection = true
+enableCORS = true
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+[browser]
+gatherUsageStats = false
+[theme]
+primaryColor = "#1F5C73"
+backgroundColor = "#F7F9FA"
+secondaryBackgroundColor = "#E6EDF0"
+textColor = "#16252D"

@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pdf
+data/*
+!data/.gitkeep
+evaluation/results/*
+!evaluation/results/.gitkeep
